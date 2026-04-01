@@ -1,0 +1,21 @@
+[package]
+name = "decode-governance-proposal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "decode-governance-proposal"
+path = "src/main.rs"
+
+[dependencies]
+solana-client.workspace = true
+solana-sdk.workspace = true
+solana-rpc-client-api.workspace = true
+solana-account-decoder-client-types.workspace = true
+clap.workspace = true
+dotenvy.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+borsh.workspace = true

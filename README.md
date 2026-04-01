@@ -6,6 +6,8 @@ A collection of CLI utilities for Solana blockchain operations.
 
 | Tool | Description |
 |------|-------------|
+| [decode-governance-proposal](crates/decode-governance-proposal/) | Decode executable instruction payloads from SPL Governance proposal transaction accounts |
+| [decode-squads-transaction](crates/decode-squads-transaction/) | Decode attached instruction payloads from Squads v3 multisig transactions |
 | [find-block](crates/find-block/) | Find the block closest to a given timestamp |
 
 ## Installation
